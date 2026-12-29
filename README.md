@@ -18,3 +18,5 @@ For parsing characters I basically rotated the lines and apply smaller versions 
 1 -1 -1 1<br />
 1 -1 -1 1<br />
 1 -1 -1 1<br />
+
+Used in [OCR](https://github.com/Muti-Kara/OCR).
